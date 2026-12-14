@@ -11,7 +11,7 @@ falling back to `/output/entry.txt`.
 
 The excuse itemises the failed estimate day by day and lands on the
 last 10% that was never an hour. No randomness, no network, no
-dependencies.
+dependencies. It lands because each candid day leaves the final admission nowhere to hide.
 
 ## Run it
 
